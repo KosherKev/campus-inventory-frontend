@@ -109,12 +109,12 @@ const Layout: React.FC = () => {
             <div className="flex items-center mb-4">
               <div className="flex-shrink-0">
                 <div className="h-8 w-8 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold">
-                  {user?.fullName.charAt(0)}
+                  {user?.fullName?.charAt(0) || 'U'}
                 </div>
               </div>
               <div className="ml-3">
-                <p className="text-sm font-medium text-gray-700">{user?.fullName}</p>
-                <p className="text-xs text-gray-500 capitalize">{user?.role}</p>
+                <p className="text-sm font-medium text-gray-700">{user?.fullName || 'User'}</p>
+                <p className="text-xs text-gray-500 capitalize">{user?.role || 'Guest'}</p>
               </div>
             </div>
             <button
